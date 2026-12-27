@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LABEL = "Muneeb Pervez"
 LINES = [
     ("Degree", "BS Computer Science, LUMS (class of 2027)"),
-    ("Research", "security, privacy, measurements"),
+    ("Research", "Security, privacy, measurements"),
     ("Labs", "DAIS, ISPL"),
     ("Papers", "ICLR, ACM Web Conference, AAAI ICWSM"),
     ("Code", "Python, C++, C, Go, MATLAB"),
