@@ -20,7 +20,7 @@ I like to study how systems break: apps that ask for more than they need, videos
 
 | Venue | Paper | What we found |
 | :-- | :-- | :-- |
-| **ICLR 2027**<br>Main Conference | [More Agents, Same Exposure](https://openreview.net/forum?id=wm1lqbE7Rb) | Splitting tools across a team of LLM agents does not make it safer. A tampered message from the orchestrator succeeds in 82% of runs. |
+| **ICLR 2027**<br>Main Conference | [More Agents, Same Exposure](https://openreview.net/forum?id=wm1lqbE7Rb) &middot; [PDF](https://m-muneeb-pervez.github.io/papers/iclr-2027-more-agents-same-exposure.pdf) &middot; [code](https://github.com/BenIlies/safemas) | Splitting tools across a team of LLM agents does not make it safer. A tampered message from the orchestrator succeeds in 82% of runs. |
 | **ACM Web Conference 2026** | [(Mis-)Informed Consent](https://doi.org/10.1145/3774904.3792969) | 85% of participants did not understand basic app permissions. |
 | **AAAI ICWSM 2027** | [Separating Clicks from Baits](https://arxiv.org/abs/2607.23739) &middot; [code](https://github.com/wajihanaveed/SCFBs) | Our strongest LLM setup detected misleading YouTube thumbnails with 93.8% accuracy. |
 | **ACM IMC 2027**<br>Under review | [Making Room for the Answer](https://m-muneeb-pervez.github.io/#pub-4) | Google's AI Overviews take their space mostly from publishers. |
